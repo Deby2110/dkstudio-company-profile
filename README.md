@@ -1,6 +1,6 @@
 # DK Studio — Company Profile
 
-Website company profile DK Studio, jasa Website, IT & Data untuk UMKM di Kupang, Nusa Tenggara Timur.
+Website company profile DK Studio, jasa Website, IT & Data untuk UMKM di Kupang, Nusa Tenggara Timur. Dibangun dengan Next.js, tema biru dan putih.
 
 ## Layanan
 - Website UMKM
@@ -12,4 +12,8 @@ Website company profile DK Studio, jasa Website, IT & Data untuk UMKM di Kupang,
 - Instagram: [@dk_studio91](https://www.instagram.com/dk_studio91/)
 - Facebook: DK Studio UMKM
 
-Buka `index.html` untuk melihat halaman company profile.
+## Menjalankan lokal
+```bash
+npm install
+npm run dev
+```
