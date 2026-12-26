@@ -17,3 +17,5 @@ Website company profile DK Studio, jasa Website, IT & Data untuk UMKM di Kupang,
 npm install
 npm run dev
 ```
+
+Website: https://deby2110.github.io/dkstudio-company-profile/
