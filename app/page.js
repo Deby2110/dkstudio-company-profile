@@ -1,3 +1,5 @@
+import { logoIcon, logoFull } from './logo';
+
 const wa =
   'https://wa.me/6282247909996?text=Halo%20DK%20Studio%2C%20saya%20ingin%20konsultasi%20website%20untuk%20usaha%20saya';
 
@@ -37,7 +39,7 @@ export default function Home() {
       <header className="nav">
         <div className="wrap nav-inner">
           <a className="logo" href="#">
-            <span className="logo-mark">DK</span> DK STUDIO
+            <img className="logo-img" src={logoIcon} alt="Logo DK Studio" /> DK STUDIO
           </a>
           <nav>
             <a href="#layanan">Layanan</a>
@@ -54,6 +56,7 @@ export default function Home() {
           <div className="blob blob-2" />
           <div className="wrap hero-grid">
             <div>
+              <img className="hero-logo" src={logoFull} alt="dkstudio — Digitalisasi UMKM" />
               <div className="badge">📍 Kupang · Nusa Tenggara Timur</div>
               <h1>
                 Bantu UMKM tampil online, <em>rapi dalam satu link</em>
@@ -186,7 +189,7 @@ export default function Home() {
 
       <footer>
         <div className="wrap">
-          <strong>DK STUDIO</strong> · Website, IT & Data untuk UMKM · Kupang, NTT
+          <img className="footer-logo" src={logoFull} alt="dkstudio — Digitalisasi UMKM" /><br /><strong>DK STUDIO</strong> · Website, IT & Data untuk UMKM · Kupang, NTT
           <br />
           Instagram <a href="https://www.instagram.com/dk_studio91/">@dk_studio91</a> ·
           Facebook <a href="https://www.facebook.com/profile.php?id=61597752126227">DK Studio UMKM</a> ·
